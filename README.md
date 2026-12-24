@@ -52,7 +52,8 @@ sotto «Assets».
 | Linux a 64 bit (Debian 12, Ubuntu 22.04 e successive) | `Euclid-Studio-0.1.0-Linux.deb` |
 
 Per sapere quale Mac hai: menu Apple › *Informazioni su questo Mac*. Serve macOS 13
-o successivo.
+o successivo. Se all'avvio il Mac avvisa che l'app non si aprirà nelle prossime versioni di
+macOS, hai installato la versione Intel su un Mac con chip Apple: scarica l'altra.
 
 **Il computer potrebbe mostrare un avviso.** Il programma non è ancora registrato
 presso Apple e Microsoft, quindi al primo avvio può comparire un messaggio che dice
