@@ -1,0 +1,75 @@
+EUCLID STUDIO - LICENZA D'USO
+Versione 1.0 - dicembre 2026
+
+Copyright (c) 2026 Giuseppe (Beppe) Innamorato e Bartolomeo (Meo) Bogliolo,
+«Euclid BG» (i «titolari»). Tutti i diritti non espressamente concessi sono
+riservati.
+
+IN BREVE (questo riassunto aiuta a leggere, ma valgono gli articoli qui sotto)
+- Per uso personale e didattico Euclid Studio è gratuito.
+- Aziende, enti e professionisti possono provarlo gratis; per usarlo nel lavoro
+  serve un accordo con i titolari.
+- Non si può vendere né ridistribuire.
+- È un software sperimentale, senza garanzie: chi lo usa ne risponde.
+
+1. Oggetto. La licenza riguarda il programma Euclid Studio, la sua
+   documentazione, le basi di conoscenza che lo accompagnano e, dove è
+   pubblicato, il suo codice sorgente (insieme, il «Software»). Installando o
+   usando il Software se ne accettano le condizioni.
+
+2. Usi gratuiti. Senza chiedere niente e senza pagare, il Software si può
+   installare e usare, su quanti computer si vuole:
+   a) per uso personale: una persona, per sé, fuori dalla propria attività di
+      lavoro;
+   b) per uso didattico: insegnamento, studio e ricerca senza scopo di lucro,
+      anche da parte di scuole, università, musei e associazioni;
+   c) per prova: un'azienda, un ente o un professionista, per il tempo che serve
+      a capire se il Software gli è utile, senza usarne i risultati nella
+      propria attività.
+   Sono comprese le copie necessarie all'installazione e al backup e, dove il
+   codice sorgente è pubblicato, la sua lettura e il suo studio.
+
+3. Uso nel lavoro. Ogni altro uso da parte di aziende, enti e professionisti, per
+   la propria attività o per i propri clienti, richiede un accordo scritto con i
+   titolari.
+
+4. Cosa non è consentito senza autorizzazione scritta dei titolari:
+   a) vendere, noleggiare, distribuire o pubblicare copie del Software, intere o
+      in parte, modificate o no;
+   b) creare e distribuire opere derivate dal Software;
+   c) offrire il Software a terzi come servizio;
+   d) togliere o alterare le indicazioni di copyright e di licenza.
+   Per far conoscere il Software si indica la pagina ufficiale da cui scaricarlo.
+
+5. I tuoi documenti e i tuoi risultati. I documenti elaborati, le risposte, le
+   prove, i rapporti e le basi di conoscenza costruite dall'utente restano
+   dell'utente, che ne fa ciò che vuole nei limiti degli articoli 2 e 3.
+
+6. Suggerimenti. Chi invia ai titolari suggerimenti, segnalazioni o idee sul
+   Software li autorizza a usarli gratuitamente, senza limiti di tempo e di
+   luogo, in qualunque versione presente o futura del Software, anche a
+   pagamento, senza che ne nasca un diritto a compensi o a menzioni.
+
+7. Componenti di altri. Il motore Euclid-MCP e i componenti elencati nel file
+   NOTICE restano soggetti alle proprie licenze, che per quei componenti
+   prevalgono su questa. I testi normativi inclusi (atti dell'Unione europea da
+   EUR-Lex, riutilizzabili ai sensi della decisione 2011/833/UE; testi di legge
+   italiani, esclusi dalla protezione ai sensi dell'art. 5 della legge 633/1941)
+   restano liberamente riutilizzabili. Le loro formalizzazioni (regole, fatti,
+   batterie di collaudo) sono opera dei titolari e ricadono in questa licenza.
+
+8. Nessuna garanzia. Il Software è sperimentale ed è fornito «così com'è», senza
+   garanzie di alcun tipo e senza impegno ad aggiornarlo o a dare assistenza. Le
+   sue risposte nascono da regole scritte da persone e possono essere incomplete
+   o sbagliate: non sono una consulenza legale e non sostituiscono il parere di un
+   professionista.
+
+9. Responsabilità. Chi usa il Software lo fa sotto la propria responsabilità. Nei
+   limiti consentiti dalla legge, i titolari non rispondono di alcun danno
+   derivante dall'uso, o dall'impossibilità di usare, il Software.
+
+10. Fine della licenza. La licenza cessa da sola se si violano gli articoli 3 e 4.
+
+11. Legge applicabile. La licenza è regolata dalla legge italiana.
+
+Per accordi e autorizzazioni: ginnamorato1961@gmail.com

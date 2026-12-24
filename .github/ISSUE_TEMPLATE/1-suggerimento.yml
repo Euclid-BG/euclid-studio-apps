@@ -1,0 +1,33 @@
+name: Un suggerimento / A suggestion
+description: Che cosa ti servirebbe, o che cosa cambieresti / What you would need, or what you would change
+title: "[Suggerimento / Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Scrivi in italiano o in inglese. Questa pagina è **pubblica**: non incollare documenti riservati. Inviando un suggerimento ci autorizzi a usarlo gratuitamente in qualsiasi versione di Euclid Studio, anche a pagamento (licenza, articolo 6).
+
+        Thank you! Write in Italian or English. This page is **public**: do not paste confidential documents. By sending a suggestion you allow us to use it free of charge in any version of Euclid Studio, including paid ones (licence, section 6).
+  - type: textarea
+    id: goal
+    attributes:
+      label: Che cosa volevi fare? / What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Che cosa ti avrebbe aiutato? / What would have helped?
+    validations:
+      required: true
+  - type: dropdown
+    id: use
+    attributes:
+      label: Come usi Euclid Studio? / How do you use Euclid Studio?
+      options:
+        - Per curiosità / Out of curiosity
+        - Per studiare o insegnare / To study or teach
+        - Lo sto provando per la mia azienda o professione / Trying it for my company or profession
+    validations:
+      required: false

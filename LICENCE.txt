@@ -1,0 +1,74 @@
+EUCLID STUDIO - LICENCE
+Version 1.0 - December 2026
+English translation; in case of doubt the Italian text prevails.
+
+Copyright (c) 2026 Giuseppe (Beppe) Innamorato and Bartolomeo (Meo) Bogliolo,
+"Euclid BG" (the "rights holders"). All rights not expressly granted are
+reserved.
+
+IN SHORT (this summary helps reading; the sections below are what counts)
+- For personal and educational use Euclid Studio is free.
+- Companies, organisations and professionals may try it free of charge; using it
+  at work requires an agreement with the rights holders.
+- It may not be sold or redistributed.
+- It is experimental software, without warranty: you use it at your own risk.
+
+1. Subject. This licence covers the Euclid Studio program, its documentation, the
+   knowledge bases that come with it and, where published, its source code
+   (together, the "Software"). By installing or using the Software you accept
+   these terms.
+
+2. Free uses. Without asking and without paying, the Software may be installed
+   and used, on as many computers as you like:
+   a) for personal use: an individual, for themselves, outside their work;
+   b) for educational use: teaching, study and non-profit research, including by
+      schools, universities, museums and associations;
+   c) for evaluation: a company, an organisation or a professional, for as long as
+      it takes to find out whether the Software is useful to them, without using
+      its results in their business.
+   This includes the copies needed for installation and backup and, where the
+   source code is published, reading and studying it.
+
+3. Use at work. Any other use by companies, organisations and professionals, for
+   their own business or for their clients, requires a written agreement with the
+   rights holders.
+
+4. Not permitted without the rights holders' written permission:
+   a) selling, renting, distributing or publishing copies of the Software, in
+      whole or in part, modified or not;
+   b) creating and distributing derivative works of the Software;
+   c) offering the Software to third parties as a service;
+   d) removing or altering copyright and licence notices.
+   To tell others about the Software, point them to its official download page.
+
+5. Your documents and results. The documents you process and the answers, proofs,
+   reports and knowledge bases you build remain yours, to do with as you please
+   within the limits of sections 2 and 3.
+
+6. Suggestions. Anyone who sends the rights holders suggestions, reports or ideas
+   about the Software authorises them to use these free of charge, without limits
+   of time or place, in any present or future version of the Software, including
+   paid ones, without any right to compensation or credit.
+
+7. Third-party components. The Euclid-MCP engine and the components listed in the
+   NOTICE file remain under their own licences, which prevail over this one for
+   those components. The included legal texts (EU acts from EUR-Lex, reusable
+   under Decision 2011/833/EU; Italian statutes, excluded from protection by
+   Art. 5 of Law 633/1941) remain freely reusable. Their formalisations (rules,
+   facts, test batteries) are the rights holders' work and fall under this
+   licence.
+
+8. No warranty. The Software is experimental and is provided "as is", without
+   warranty of any kind and with no commitment to update or support it. Its
+   answers come from rules written by people and may be incomplete or wrong: they
+   are not legal advice and do not replace a professional's opinion.
+
+9. Liability. You use the Software at your own risk. To the extent permitted by
+   law, the rights holders are not liable for any damage arising from the use of,
+   or inability to use, the Software.
+
+10. End of the licence. The licence ends by itself on breach of sections 3 and 4.
+
+11. Governing law. This licence is governed by Italian law.
+
+Agreements and permissions: ginnamorato1961@gmail.com

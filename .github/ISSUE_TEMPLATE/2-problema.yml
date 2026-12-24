@@ -1,0 +1,47 @@
+name: Qualcosa non funziona / Something does not work
+description: Un errore, una risposta che ti sembra sbagliata, un'installazione che si ferma / An error, an answer that looks wrong, an installation that stops
+title: "[Problema / Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questa pagina è **pubblica**: non incollare documenti riservati. / This page is **public**: do not paste confidential documents.
+  - type: textarea
+    id: what
+    attributes:
+      label: Che cosa è successo, e che cosa ti aspettavi? / What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Come si ripete, passo per passo? / How can it be repeated, step by step?
+    validations:
+      required: false
+  - type: dropdown
+    id: system
+    attributes:
+      label: Computer
+      options:
+        - Mac, chip Apple / Apple chip
+        - Mac, Intel
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versione di Euclid Studio / Euclid Studio version
+      placeholder: "0.1.0"
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Registro, se c'è un errore / Log, if there is an error
+      description: Menu File › Apri il registro. Rileggilo prima di incollarlo. / File menu › Open the log. Read it before pasting it.
+      render: text
+    validations:
+      required: false

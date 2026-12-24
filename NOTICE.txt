@@ -1,0 +1,60 @@
+Euclid Studio — componenti di terze parti / third-party components
+
+Euclid Studio è distribuito con la licenza in LICENSE. Usa i componenti
+seguenti, ciascuno con la propria licenza, che LICENSE non modifica.
+Euclid Studio is distributed under LICENSE and uses the components below, each
+under its own licence, which LICENSE does not change.
+
+Motore di ragionamento / reasoning engine
+  euclid-mcp ............ Apache-2.0   https://github.com/Euclid-BG/Euclid-MCP
+
+Dipendenze Python dirette / direct Python dependencies
+  fastapi ............... MIT
+  uvicorn ............... BSD-3-Clause
+  jinja2 ................ BSD-3-Clause
+  python-multipart ...... Apache-2.0
+  sqlalchemy ............ MIT
+  alembic ............... MIT
+  pydantic .............. MIT
+  pydantic-settings ..... MIT
+  httpx ................. BSD-3-Clause
+  pdfplumber ............ MIT          (pdfminer.six MIT, pypdfium2 BSD-3-Clause/Apache-2.0)
+  openpyxl .............. MIT
+  reportlab ............. BSD-3-Clause
+  python-docx ........... MIT
+
+Le dipendenze transitive sono tutte sotto licenze permissive (MIT, BSD,
+Apache-2.0, PSF-2.0, MIT-CMU), con l'eccezione di certifi (MPL-2.0, usato senza
+modifiche). Nessuna è GPL o AGPL. / All transitive dependencies are under
+permissive licences (MIT, BSD, Apache-2.0, PSF-2.0, MIT-CMU), except certifi
+(MPL-2.0, used unmodified). None is GPL or AGPL.
+
+JavaScript incluso / vendored JavaScript
+  htmx 2.0.4 ............ BSD Zero Clause (0BSD)   studio/web/static/vendor/htmx.min.js
+
+Immagine Docker / Docker image
+  Python 3.12 (python:3.12-slim) ........ PSF-2.0, su Debian (licenze dei pacchetti Debian)
+  SWI-Prolog (swi-prolog-nox) ........... BSD-2-Clause
+
+App per il computer / desktop app
+  Tauri 2 (tauri, wry, tao) ... MIT o/or Apache-2.0
+  plugin opener, single-instance MIT o/or Apache-2.0
+  altre librerie Rust / other crates: MIT, Apache-2.0, BSD, Zlib, Unicode-3.0,
+  Unlicense, 0BSD; cssparser, cssparser-macros, dtoa-short, option-ext e/and
+  selectors sono/are MPL-2.0, usate senza modifiche / used unmodified.
+  Python 3.12 ................. PSF-2.0
+  Solo su Windows / Windows only: OpenSSL (Apache-2.0), SQLite (public domain),
+  libffi (MIT), expat (MIT), bzip2, zlib, liblzma (0BSD), pywin32 (PSF),
+  WebView2Loader (BSD-3-Clause), Microsoft Visual C++ runtime (ridistribuibile /
+  redistributable).
+  PyInstaller (bootloader) .... GPL-2.0-or-later con/with Bootloader-exception:
+  l'eccezione permette di distribuire l'eseguibile prodotto con qualunque
+  licenza / the exception allows the resulting executable under any licence.
+  Usato solo per Mac e Linux / used on Mac and Linux only.
+
+Testi normativi / legal texts
+  Regolamento (UE) 2024/1689, Regolamento (UE) 2022/2554, Regolamento delegato
+  (UE) 2024/1772 — © Unione europea, EUR-Lex, riuso consentito ai sensi della
+  decisione 2011/833/UE.
+  D.Lgs. 4 settembre 2024, n. 138 — testo di legge, non protetto ai sensi
+  dell'art. 5 della legge 22 aprile 1941, n. 633.
