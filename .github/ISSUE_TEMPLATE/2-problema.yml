@@ -28,6 +28,7 @@ body:
         - Mac, Intel
         - Windows 11
         - Windows 10
+        - Linux
     validations:
       required: true
   - type: input

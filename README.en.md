@@ -4,7 +4,7 @@
 
 > **Every answer, a proof.**
 
-Euclid Studio is a program for Mac and Windows that reads documents full of rules
+Euclid Studio is a program for Mac, Windows and Linux that reads documents full of rules
 (laws, regulations, company procedures) and answers questions such as "does this rule
 apply to us?". Next to every answer it shows **why**: the rules it applied, the facts it
 used and the exact sentence of the document they come from.
@@ -47,6 +47,7 @@ page, under "Assets".
 | Mac with an Apple chip (M1 and later) | `Euclid-Studio-0.1.0-Mac-Apple-Silicon.dmg` |
 | Mac with an Intel processor | `Euclid-Studio-0.1.0-Mac-Intel.dmg` |
 | Windows 10 or 11, 64-bit | `Euclid-Studio-0.1.0-Windows.exe` |
+| 64-bit Linux (Debian 12, Ubuntu 22.04 and later) | `Euclid-Studio-0.1.0-Linux.deb` |
 
 To find out which Mac you have: Apple menu › *About This Mac*. macOS 13 or later is required.
 
@@ -59,6 +60,16 @@ Download it only from this page, then:
   Euclid Studio and press *Open Anyway*;
 - **on Windows**: open the file. If "Windows protected your PC" appears, press *More info*
   and then *Run anyway*.
+
+**On Linux** open a terminal in the folder where you downloaded the file and type:
+
+```bash
+sudo apt install ./Euclid-Studio-0.1.0-Linux.deb
+```
+
+Euclid Studio appears in the applications menu. If the window stays white (it happens with
+some graphics cards), start it from the terminal with
+`WEBKIT_DISABLE_DMABUF_RENDERER=1 euclid-studio`.
 
 If you want to check that the file arrived intact, the codes are in `SHA256SUMS.txt`, next
 to the programs.
